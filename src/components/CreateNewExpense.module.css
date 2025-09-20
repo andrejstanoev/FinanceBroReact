@@ -1,0 +1,44 @@
+.createnewexpense {
+  border: 1px solid grey;
+  min-width: 200px;
+  width: 641px;
+  margin: 20px 10px 10px 10px;
+  border-radius: 20px;
+  box-shadow: 1px 1px 8px grey;
+}
+
+.createnewexpense h3,
+p,
+input {
+  margin-left: 15px;
+}
+
+.createnewexpense p {
+  margin-bottom: 4px;
+}
+
+.createnewexpense p:last-of-type {
+  color: red;
+  font-size: 15px;
+  margin: 15px 0px 3px 15px;
+}
+
+.createnewexpense input {
+  width: 600px;
+  min-width: 180px;
+  height: 30px;
+  border-radius: 20px;
+  border-color: grey;
+}
+
+.createnewexpense button {
+  display: block;
+  min-width: 180px;
+  margin: 20px;
+  width: 300px;
+  border-radius: 20px;
+  background-color: rgb(72, 158, 245);
+  color: white;
+  cursor: pointer;
+  padding: 10px 0px;
+}

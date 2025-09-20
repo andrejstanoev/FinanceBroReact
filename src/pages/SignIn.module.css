@@ -1,0 +1,81 @@
+.background {
+  background-color: rgb(253, 249, 249);
+  height: 701px;
+}
+.box {
+  border: 1px solid lightgray;
+  box-shadow: 0px 0px 47.1px grey;
+  border-radius: 15px;
+  width: 500px;
+  text-align: center;
+  margin: 0 auto;
+  position: relative;
+  top: 92px;
+  background-color: white;
+}
+.form {
+  text-align: left;
+  margin-left: 80px;
+  margin-right: 80px;
+}
+
+.topbar {
+  display: flex;
+  justify-content: space-between;
+  background-color: rgb(72, 158, 245);
+  height: 70px;
+  line-height: 70px;
+}
+
+.button {
+  background-color: rgb(72, 158, 245);
+  color: white;
+  font-weight: 600;
+  font-size: 15px;
+  padding: 10px 15px;
+  margin: 20px 10px 10px 0px;
+  border-radius: 15px;
+  height: 45px;
+  width: 100px;
+  border: none;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+.button:hover {
+  background-color: rgb(55, 122, 189);
+}
+
+.button:active {
+  background-color: rgb(203, 239, 252);
+}
+
+.input {
+  padding: 10px;
+  border-radius: 10px;
+  width: 317px;
+}
+.p {
+  padding: 0px;
+  margin-bottom: 1px;
+  margin-left: 2px;
+}
+
+.links {
+  margin-right: 20px;
+}
+
+.links a {
+  text-decoration: none;
+  background-color: white;
+  line-height: 70px;
+  border-radius: 20px;
+  padding: 10px;
+  font-weight: bold;
+  color: black;
+  transition: all 0.3s;
+}
+
+.links a:hover {
+  background-color: rgb(199, 198, 198);
+}

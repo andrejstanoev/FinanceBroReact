@@ -1,0 +1,51 @@
+.header div button {
+  display: block;
+  margin: 20px 45px 20px 20px;
+  background-color: red;
+  color: white;
+  border-radius: 20px;
+  font-weight: bold;
+  font-size: 14px;
+  border: 1px solid grey;
+  padding: 14px;
+  cursor: pointer;
+}
+
+.header div {
+  background-color: rgb(72, 158, 245);
+  display: flex;
+  justify-content: space-between;
+}
+
+.header div a {
+  margin: 20px 20px 20px 45px;
+  font-size: 30px;
+}
+
+.header section {
+  display: flex;
+}
+
+.header section h1 {
+  margin: 42px 10px 40px 45px;
+  font-size: 37px;
+}
+
+.header nav {
+  margin: 42px 10px 40px 45px;
+  border-bottom: 1px solid black;
+  width: max-content;
+}
+
+.header nav a {
+  margin-right: 20px;
+  padding: 5px 0px 0px 0px;
+  font-size: 29px;
+  /* border-left: 1px solid rgb(72, 158, 245);
+  border-right: 1px solid rgb(72, 158, 245); */
+  color: rgb(72, 158, 245);
+  text-decoration: none;
+}
+.header nav a:last-of-type {
+  margin-right: 0px;
+}

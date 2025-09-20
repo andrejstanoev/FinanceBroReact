@@ -1,0 +1,39 @@
+.container {
+  margin-top: 27px;
+  margin-left: 10px;
+  margin-right: 10px;
+}
+
+.statscontainer {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+}
+
+.statscontainer p {
+  margin: 0px;
+  padding: 0px;
+  font-size: 16px;
+}
+
+.progressContainer {
+  width: 100%;
+  background-color: #e0e0e0;
+  border-radius: 5px;
+  overflow: hidden;
+}
+
+.progressBar {
+  height: 16px;
+  /* background-color: rgb(72, 158, 245); */
+  text-align: center;
+  color: white;
+  line-height: 25px;
+  white-space: nowrap;
+}
+
+.span {
+  font-size: 14px;
+  color: rgb(96, 96, 96);
+  font-weight: bold;
+}

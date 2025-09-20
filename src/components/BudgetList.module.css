@@ -1,0 +1,25 @@
+.container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  border: 1px dashed black;
+  width: 300px;
+  height: 137px;
+  border-radius: 20px;
+  cursor: pointer;
+  background-color: rgb(239, 238, 238);
+}
+
+.container span {
+  font-size: 39px;
+}
+
+.container p {
+  margin: 0px;
+  padding: 0px;
+}
+
+.container:hover {
+  background-color: rgb(200, 200, 200);
+}

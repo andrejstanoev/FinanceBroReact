@@ -1,0 +1,137 @@
+.exitbutton {
+  cursor: pointer;
+  color: black;
+  font-weight: bold;
+  font-size: 27px;
+  border: none;
+  border-radius: 50%;
+  margin: 20px;
+  transition: all 0.3s;
+}
+
+.exitbutton:hover {
+  background-color: rgb(162, 162, 162);
+}
+
+.buttons {
+  display: flex;
+  justify-content: space-between;
+  margin: 20px 40px;
+}
+
+.buttons div:nth-of-type(1) span {
+  font-weight: bold;
+  font-size: 32px;
+  margin: 20px 20px 20px 0px;
+}
+
+.actionbuttons {
+  margin: 20px;
+}
+
+.editbutton {
+  margin-right: 10px;
+  padding: 5px 20px;
+  background-color: rgb(72, 158, 245);
+  color: white;
+  text-transform: uppercase;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.deletebutton {
+  margin-right: 10px;
+  padding: 5px 20px;
+  background-color: red;
+  color: white;
+  text-transform: uppercase;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.middlecontainer {
+  display: flex;
+  gap: 70px;
+}
+
+.budgetcontainer {
+  width: 600px;
+  min-width: 200px;
+  height: 179px;
+  border: 1px solid grey;
+  margin: 20px 30px 10px 60px;
+  border-radius: 20px;
+  box-shadow: 1px 1px 8px grey;
+}
+
+.namemoney {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.name {
+  font-weight: bold;
+  font-size: 23px;
+  margin-left: 15px;
+  line-height: 44px;
+  margin-bottom: 5px;
+}
+
+.money {
+  font-weight: bold;
+  font-size: 30px;
+  margin-right: 15px;
+  color: rgb(72, 158, 245);
+  margin-bottom: 5px;
+}
+
+.numitems {
+  margin: 0px 0px 0px 15px;
+  font-size: 14px;
+  color: rgb(56, 53, 53);
+}
+
+.expensecontainer {
+  margin-top: 50px;
+}
+
+.expensecontainer h2 {
+  margin-top: 20px;
+  margin-left: 60px;
+}
+
+.tablecontainer {
+  display: flex;
+  justify-content: center;
+}
+
+.noexpensesmessage {
+  margin-left: 61px;
+  font-size: 28px;
+}
+
+.table {
+  border-collapse: collapse;
+  margin: 25px 0px;
+  font-size: 16px;
+  min-width: 400px;
+  max-width: 1000px;
+  width: 821px;
+  border: 1px solid lightgray;
+}
+
+.table thead tr {
+  background-color: rgb(72, 158, 245);
+  text-align: left;
+}
+
+.table th,
+.table td {
+  padding: 10px;
+}
+
+.table tbody td {
+  background-color: rgb(250, 248, 248);
+  border-bottom: 1px solid lightgray;
+}
